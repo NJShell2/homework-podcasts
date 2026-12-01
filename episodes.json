@@ -960,6 +960,16 @@
     "duration": "4:30"
   },
   {
+    "id": "james-take-home-quiz-topic-5-1-2026-12-02",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "Take-home Quiz, Topic 5.1",
+    "due": "2026-12-02",
+    "desc": "Marcus reviews the Mean Value Theorem ahead of the December 2 take-home quiz: the two hypotheses, the four-step method, Rolle's theorem, and the traps to avoid. Study prep only; this episode has none of the quiz's questions or answers.",
+    "file": "episodes/james-take-home-quiz-topic-5-1-2026-12-02.mp3",
+    "duration": "2:47"
+  },
+  {
     "id": "james-peer-review-workshop-2026-12-03",
     "kid": "James",
     "subject": "English",
