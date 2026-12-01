@@ -910,6 +910,16 @@
     "duration": "1:24"
   },
   {
+    "id": "james-ws-topic-5-3-5-4-2026-12-01",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "WS Topic 5.3/5.4",
+    "due": "2026-12-01",
+    "desc": "Marcus explains Topics 5.3 and 5.4: sign charts for increasing and decreasing intervals, domain breaks, and the First Derivative Test, including the no-sign-change trap. Practice material built from the topics.",
+    "file": "episodes/james-ws-topic-5-3-5-4-2026-12-01.mp3",
+    "duration": "4:14"
+  },
+  {
     "id": "james-4-7-nested-if-statements-2026-12-02",
     "kid": "James",
     "subject": "CS A",
