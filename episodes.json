@@ -920,6 +920,16 @@
     "duration": "4:14"
   },
   {
+    "id": "james-test-unit-4-retake-2026-12-01",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "Test Unit 4 Retake",
+    "due": "2026-12-01",
+    "desc": "Marcus reviews Unit 4 for the retake: interpreting derivatives, motion, applied rates, related rates, linearization, and L'Hospital's Rule, one worked practice example per problem type.",
+    "file": "episodes/james-test-unit-4-retake-2026-12-01.mp3",
+    "duration": "2:14"
+  },
+  {
     "id": "james-4-7-nested-if-statements-2026-12-02",
     "kid": "James",
     "subject": "CS A",
