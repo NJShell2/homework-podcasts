@@ -770,6 +770,16 @@
     "duration": "2:32"
   },
   {
+    "id": "james-unit-6-mcq-ap-classroom-2026-11-23",
+    "kid": "James",
+    "subject": "Physics C Mechanics AP",
+    "assignment": "Unit 6 MCQ AP Classroom",
+    "due": "2026-11-23",
+    "desc": "Marcus explains Unit 6 rotational energy and angular momentum: moment of inertia, conservation of angular momentum, torque, and rolling motion, with practice examples. Practice material only; the actual AP Classroom quiz questions are not visible.",
+    "file": "episodes/james-unit-6-mcq-ap-classroom-2026-11-23.mp3",
+    "duration": "4:43"
+  },
+  {
     "id": "james-4-4-casting-rounding-2026-11-24",
     "kid": "James",
     "subject": "CS A",
