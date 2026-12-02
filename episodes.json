@@ -970,6 +970,16 @@
     "duration": "2:47"
   },
   {
+    "id": "james-ws-topic-5-5-2026-12-02",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "WS Topic 5.5",
+    "due": "2026-12-02",
+    "desc": "Marcus explains the Candidates Test for absolute extrema: critical points plus endpoints, then compare.",
+    "file": "episodes/james-ws-topic-5-5-2026-12-02.mp3",
+    "duration": "2:07"
+  },
+  {
     "id": "james-peer-review-workshop-2026-12-03",
     "kid": "James",
     "subject": "English",
