@@ -1120,6 +1120,16 @@
     "duration": "11:24"
   },
   {
+    "id": "james-ws-topic-5-7-2026-12-04",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "WS Topic 5.7",
+    "due": "2026-12-04",
+    "desc": "Marcus explains the Second Derivative Test: classifying local extremes from the sign of f double prime, the inconclusive case, and reading a graph from f, f prime, and f double prime.",
+    "file": "episodes/james-ws-topic-5-7-2026-12-04.mp3",
+    "duration": "2:39"
+  },
+  {
     "id": "james-final-research-essay-2026-12-07",
     "kid": "James",
     "subject": "English",
