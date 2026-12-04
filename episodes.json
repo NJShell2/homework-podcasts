@@ -1080,16 +1080,6 @@
     "duration": "2:34"
   },
   {
-    "id": "isabella-balancing-equations-2026-12-04",
-    "kid": "Isabella",
-    "subject": "Chemistry II",
-    "assignment": "Balancing Equations",
-    "due": "2026-12-04",
-    "desc": "Marcus teaches the balancing method (conservation of mass, coefficients vs subscripts, the balancing order, the even-out trick, polyatomic ions as units) with worked practice examples. Practice material: the real Pearson problems were not visible.",
-    "file": "episodes/isabella-balancing-equations-2026-12-04.mp3",
-    "duration": "3:46"
-  },
-  {
     "id": "isabella-lincoln-letter-emancipation-proclamation-2026-12-04",
     "kid": "Isabella",
     "subject": "US History",
@@ -1118,6 +1108,16 @@
     "desc": "Marcus drills all 90 words from Lists 4-9 with definitions and memory hooks, with extra rapid-fire passes over Lists 5 and 8, James's weakest lists.",
     "file": "episodes/james-vocab-review-4-6-and-7-9-2026-12-04.mp3",
     "duration": "11:39"
+  },
+  {
+    "id": "isabella-balancing-equations-2026-12-04",
+    "kid": "Isabella",
+    "subject": "Chemistry",
+    "assignment": "Balancing Equations",
+    "due": "2026-12-04",
+    "desc": "Marcus walks through all 15 real Pearson Balancing Equations items in order, with every answer and the reasoning. Items 1-2 and 3A are already complete; the walkthrough starts at item 3 Part B.",
+    "file": "episodes/isabella-balancing-equations-2026-12-04.mp3",
+    "duration": "11:24"
   },
   {
     "id": "james-final-research-essay-2026-12-07",
