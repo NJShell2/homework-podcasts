@@ -1300,16 +1300,6 @@
     "duration": "2:23"
   },
   {
-    "id": "isabella-week-16-jump-start-2026-12-11",
-    "kid": "Isabella",
-    "subject": "Management Fundamentals",
-    "assignment": "Week 16 Jump Start",
-    "due": "2026-12-11",
-    "desc": "Marcus walks through five practice Jump Start prompts in the Week 15 daily format. Practice material only: the real Week 16 prompts unlock in Canvas on Dec 7.",
-    "file": "episodes/isabella-week-16-jump-start-2026-12-11.mp3",
-    "duration": "1:46"
-  },
-  {
     "id": "james-ec-vocab-list-12-2026-12-11",
     "kid": "James",
     "subject": "English 12",
@@ -1328,6 +1318,16 @@
     "desc": "Marcus explains Reconstruction and the twelve questions behind Isabella's Chapter 15-1 post, from Black participation to the courts that narrowed the amendments.",
     "file": "episodes/isabella-chapter-15-1-2026-12-11.mp3",
     "duration": "3:28"
+  },
+  {
+    "id": "isabella-week-16-jump-start-2026-12-11",
+    "kid": "Isabella",
+    "subject": "Management Fundamentals",
+    "assignment": "Week 16 Jump Start",
+    "due": "2026-12-11",
+    "desc": "Marcus walks through the five Chapter 7 Jump Start prompts: ethics, social responsibility, integrity, five generations at work, and employee satisfaction.",
+    "file": "episodes/isabella-week-16-jump-start-2026-12-11.mp3",
+    "duration": "3:06"
   },
   {
     "id": "isabella-semester-exams-2026-12-14",
