@@ -1190,6 +1190,16 @@
     "duration": "1:37"
   },
   {
+    "id": "james-ws-topic-5-8-2026-12-07",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "WS Topic 5.8",
+    "due": "2026-12-07",
+    "desc": "Marcus explains how to sketch graphs of functions and their derivatives, the topic of worksheet 5.8, with practice examples.",
+    "file": "episodes/james-ws-topic-5-8-2026-12-07.mp3",
+    "duration": "2:18"
+  },
+  {
     "id": "james-4-12-bingo-caller-frq-2026-12-08",
     "kid": "James",
     "subject": "CS A",
