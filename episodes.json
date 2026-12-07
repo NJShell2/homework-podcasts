@@ -1430,6 +1430,16 @@
     "duration": "4:21"
   },
   {
+    "id": "james-final-exam-review-s1-2026-12-15",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "Final Exam Review S1",
+    "due": "2026-12-15",
+    "desc": "Marcus reviews Units 1 to 5 for the Semester 1 final exam, one worked practice example per unit.",
+    "file": "episodes/james-final-exam-review-s1-2026-12-15.mp3",
+    "duration": "1:57"
+  },
+  {
     "id": "isabella-chapter-15-2-2026-12-16",
     "kid": "Isabella",
     "subject": "US History",
