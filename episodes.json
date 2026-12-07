@@ -1220,6 +1220,16 @@
     "duration": "2:33"
   },
   {
+    "id": "james-ws-topic-5-10-5-11-2026-12-08",
+    "kid": "James",
+    "subject": "Calculus",
+    "assignment": "WS Topic 5.10/5.11",
+    "due": "2026-12-08",
+    "desc": "Marcus explains the five-step optimization method for worksheet topics 5.10 and 5.11, with practice examples.",
+    "file": "episodes/james-ws-topic-5-10-5-11-2026-12-08.mp3",
+    "duration": "1:50"
+  },
+  {
     "id": "isabella-due-12-9-5-2-hw-rational-exponents-radicals-2026-12-09",
     "kid": "Isabella",
     "subject": "Algebra II",
