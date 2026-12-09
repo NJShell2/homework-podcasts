@@ -1478,5 +1478,15 @@
     "desc": "Marcus runs through the first 100 terms of the teacher's AP English Final Exam Quizlet set, every term with its real definition. Terms 101-180 are still behind a Quizlet sign-up wall and are not covered yet.",
     "file": "episodes/james-final-exam-vocabulary-2026-12-16.mp3",
     "duration": "6:27"
+  },
+  {
+    "id": "isabella-final-exam-2026-12-18",
+    "kid": "Isabella",
+    "subject": "US History",
+    "assignment": "Final Exam",
+    "due": "2026-12-18",
+    "desc": "Final Exam review: Chapters 13, 14, 15, 17. 100 objective questions plus 3 short answer/essay questions, Fri Dec 18, Period 3, 7:50-9:30 AM.",
+    "file": "episodes/isabella-final-exam-2026-12-18.mp3",
+    "duration": "3:00"
   }
 ]
