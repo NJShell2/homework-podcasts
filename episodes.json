@@ -1410,6 +1410,16 @@
     "duration": "1:36"
   },
   {
+    "id": "isabella-unit-3-packet-lessons-1-4-2026-12-11",
+    "kid": "Isabella",
+    "subject": "Computing Foundations",
+    "assignment": "Unit 3 Packet - Lessons 1-4",
+    "due": "2026-12-11",
+    "desc": "Marcus preps Isabella for today's Unit 3 packet: operating systems, CPU versus GPU, and the hardware that powers AI. Practice material, since the packet itself is on paper.",
+    "file": "episodes/isabella-unit-3-packet-lessons-1-4-2026-12-11.mp3",
+    "duration": "1:56"
+  },
+  {
     "id": "isabella-semester-exams-2026-12-14",
     "kid": "Isabella",
     "subject": "Algebra II",
